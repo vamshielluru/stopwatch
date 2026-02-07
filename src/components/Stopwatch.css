@@ -1,0 +1,68 @@
+.stopwatch-container {
+  width: 320px;
+  margin: 120px auto;
+  padding: 35px 30px;
+  text-align: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.time {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px 0;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+}
+
+.btn-group {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.start {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.stop {
+  background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+.reset {
+  background: linear-gradient(135deg, #30cfd0, #330867);
+}
